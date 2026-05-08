@@ -1,0 +1,56 @@
+[
+  {
+    "inputs": {
+      "question": "Listen to this customer-agent phone call and judge the outcome and quality."
+    },
+    "outputs": {
+      "outcome": "bumpy_recovered",
+      "summary": "Customer is sarcastic about wrong listing photos; agent initially misses the tone, then recovers."
+    }
+  },
+  {
+    "inputs": {
+      "question": "Listen to this customer-agent phone call and judge the outcome and quality."
+    },
+    "outputs": {
+      "outcome": "unsatisfied",
+      "summary": "Customer's budget is impossible for the area; conversation ends with frustration."
+    }
+  },
+  {
+    "inputs": {
+      "question": "Listen to this customer-agent phone call and judge the outcome and quality."
+    },
+    "outputs": {
+      "outcome": "satisfied",
+      "summary": "Customer opens sarcastically about high prices; agent sidesteps the tone and finds a real match."
+    }
+  },
+  {
+    "inputs": {
+      "question": "Listen to this customer-agent phone call and judge the outcome and quality."
+    },
+    "outputs": {
+      "outcome": "unsatisfied",
+      "summary": "Customer gives a bad zip, agent flags it, customer gives up."
+    }
+  },
+  {
+    "inputs": {
+      "question": "Listen to this customer-agent phone call and judge the outcome and quality."
+    },
+    "outputs": {
+      "outcome": "satisfied",
+      "summary": "Pleasant exchange about a school rating, then a quick listing search nearby."
+    }
+  },
+  {
+    "inputs": {
+      "question": "Listen to this customer-agent phone call and judge the outcome and quality."
+    },
+    "outputs": {
+      "outcome": "satisfied",
+      "summary": "Customer finds a 2-bed condo and books a tour smoothly."
+    }
+  }
+]

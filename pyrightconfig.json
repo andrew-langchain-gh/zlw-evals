@@ -1,0 +1,10 @@
+{
+    "venvPath": ".",
+    "venv": ".venv",
+    "include": ["."],
+    "extraPaths": ["."],
+    "typeCheckingMode": "standard",
+    "useLibraryCodeForTypes": true,
+    "reportMissingImports": "error",
+    "reportMissingTypeStubs": "none"
+}
